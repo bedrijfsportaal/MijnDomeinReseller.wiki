@@ -1,3 +1,3 @@
-Parameter     |     Waarde     |     Verplicht
-------------------------------------------------------
-user          | Username API   |   Ja
+| Parameter     | Waarde             | Verplicht  |
+| ------------- |:------------------:| ----------:|
+| User          | Username API       | Ja         |
